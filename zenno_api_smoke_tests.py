@@ -33,7 +33,7 @@ BASE_URL = "http://localhost:8160/v1"
 
 # API Token для авторизации (получить в личном кабинете ZennoLab)
 # Раздел: Products → ZennoBrowser → API Control
-API_TOKEN = "mAmPzyayRFtka6OtbLUHLGXMFJ6ZaZfH"  # <-- Вставь свой актуальный токен
+API_TOKEN = ""  # <-- Вставь свой актуальный токен 
 
 # Заголовки для всех запросов
 HEADERS = {
